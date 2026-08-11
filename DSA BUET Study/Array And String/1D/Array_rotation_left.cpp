@@ -13,8 +13,8 @@ using namespace std;
         return result;
     }
 
-int main(){
 
+int main(){
     vector<int> arr = {1,2,3,4,5};
     vector<int> a = rotate_left(arr,3);
     for (int i = 0; i < a.size(); i++)
